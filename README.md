@@ -56,3 +56,6 @@ jupyter notebook hipotez_testi_satis_datasi.ipynb
 ├── requirements.txt
 └── README.md
 ```
+## Power BI Dashboard
+
+![Satış Performansı və Hipotez Analizi](figures/dashboard.png)
