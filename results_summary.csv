@@ -1,0 +1,10 @@
+﻿№,Hipotez,Test,p-value,Effekt,Qərar,Bonferroni ilə də əhəmiyyətli?
+H1,Dekabr və Yanvar günlük gəliri fərqlidir,Mann-Whitney U,< 0.001,"Dekabr orta 36,570 AZN, Yanvar orta 22,219 AZN (+65%)",H0 rədd edilir,Bəli
+H2,2025-in günlük gəliri 2024-dən fərqlidir,Welch t-test,0.198,"2024 orta 26,731 AZN, 2025 orta 28,236 AZN (+5.6%)",H0 rədd edilmir,Xeyr
+H3,Kondisioner satışı aylar üzrə bərabər deyil,Chi-square uyğunluq,< 0.001,May-Avqust satış sətirlərinin 78%-ni verir (bərabər paylanmada ~33%),H0 rədd edilir,Bəli
+H4,Müştəri tipi ilə alış günü əlaqəlidir,Chi-square müstəqillik,< 0.001,"Həftəsonu payı: fərdi 37%, korporativ 2% (Cramér's V = 0.23)",H0 rədd edilir,Bəli
+H5,Korporativ sifariş fərdidən fərqlidir (məbləğ),Mann-Whitney U,< 0.001,"Median: korporativ 2,778 AZN, fərdi 599 AZN (rank-biserial = 0.63)",H0 rədd edilir,Bəli
+H6a,Fərdi: endirim alış miqdarına təsir edir,ANOVA,0.581,Orta miqdar 1.17-1.19 arasında dəyişir (F = 0.72),H0 rədd edilmir,Xeyr
+H6b,Korporativ: endirimli alışda miqdar fərqlidir,Welch t-test,< 0.001,"Endirimsiz 2.08 ədəd (n=550), endirimli 8.51 ədəd (n=1857)",H0 rədd edilir,Bəli
+H7,Bahalı sifarişlərdə kredit payı fərqlidir,Chi-square müstəqillik,< 0.001,"Kredit payı: 800 AZN və aşağı 3.7%, 800 AZN-dən çox 37.6% (Cramér's V = 0.43)",H0 rədd edilir,Bəli
+H8,Onlayn sifarişlərdə qaytarma fərqlidir,Chi-square müstəqillik,< 0.001,"Qaytarma: onlayn 7.3%, fiziki 3.4% (Cramér's V = 0.08)",H0 rədd edilir,Bəli
