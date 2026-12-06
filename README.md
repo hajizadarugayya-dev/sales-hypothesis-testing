@@ -50,8 +50,9 @@ jupyter notebook hipotez_testi_satis_datasi.ipynb
 ## Qovluq quruluşu
 ```
 ├── data/Satis_Datasi.xlsx
-├── figures/                 # testlərin qrafikləri
+├── figures/                      # qrafiklər və dashboard şəkilləri
 ├── hipotez_testi_satis_datasi.ipynb
+├── satis_hipotez_dashboard.pbix  # Power BI dashboard
 ├── results_summary.csv
 ├── requirements.txt
 └── README.md
